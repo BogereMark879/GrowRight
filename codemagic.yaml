@@ -10,5 +10,7 @@ workflows:
     scripts:
       - name: Get packages
         script: flutter pub get
-      - name: Build iOS without signing
-        script: flutter build ios --debug --no-codesign
+      - name: Build for iOS simulator
+        script: flutter build ios --debug --simulator
+    artifacts:
+      - build/ios/iphonesimulator/Runner.app

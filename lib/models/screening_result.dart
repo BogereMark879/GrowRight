@@ -149,17 +149,11 @@ class ScreeningResult {
   String get ageSummary => formatAge(ageInDays);
 }
 
-/// "1 year, 3 months" style summary from an age in days, using WHO's
-/// average month length of 30.4375 days.
+/// "11.90 months" style summary from an age in days, using WHO's
+/// average month length of 30.4375 days. Under 31 days, shows days.
 String formatAge(int ageInDays) {
   if (ageInDays < 31) {
     return '$ageInDays day${ageInDays == 1 ? '' : 's'}';
   }
-  final totalMonths = (ageInDays / 30.4375).floor();
-  final years = totalMonths ~/ 12;
-  final months = totalMonths % 12;
-  String plural(int n, String word) => '$n $word${n == 1 ? '' : 's'}';
-  if (years == 0) return plural(months, 'month');
-  if (months == 0) return plural(years, 'year');
-  return '${plural(years, 'year')}, ${plural(months, 'month')}';
+  return '${(ageInDays / 30.4375).toStringAsFixed(2)} months';
 }

@@ -166,7 +166,8 @@ void main() {
 
   test('formatAge', () {
     expect(formatAge(10), '10 days');
-    expect(formatAge(400), '1 year, 1 month');
-    expect(formatAge(731), '2 years');
+    expect(formatAge(400), '13.14 months');
+    expect(formatAge(362), '11.89 months');
+    expect(formatAge(731), '24.02 months');
   });
 }

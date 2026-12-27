@@ -91,11 +91,6 @@ class ResultScreen extends StatelessWidget {
                         stuntingLineLabel: 'Stunting line',
                       ),
                     ),
-                    const SizedBox(height: 6),
-                    const Text(
-                        'The dot is your child. Tap the chart to read it.',
-                        style: TextStyle(
-                            fontSize: 12, color: AppColors.textSecondary)),
                   ],
                 ),
               ),

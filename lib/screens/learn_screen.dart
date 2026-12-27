@@ -72,7 +72,7 @@ class LearnScreen extends StatelessWidget {
               title: 'Measure your child from 2 to 5 years (standing up)',
               emphasizeInstructionHeadings: true,
               illustrationAsset:
-                  'assets/images/Measuring a child standing up.png',
+                  'assets/images/image.png',
               illustrationSemanticLabel:
                   'A child standing against a wall while being measured.',
               body: 'What you need:\n'

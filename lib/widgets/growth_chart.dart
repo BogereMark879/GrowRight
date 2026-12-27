@@ -402,9 +402,11 @@ class GrowthChartLegend extends StatelessWidget {
           children: [
             swatch,
             const SizedBox(width: 6),
-            Text(label,
-                style: const TextStyle(
-                    fontSize: 12, color: AppColors.textSecondary)),
+            Flexible(
+              child: Text(label,
+                  style: const TextStyle(
+                      fontSize: 12, color: AppColors.textSecondary)),
+            ),
           ],
         );
     Widget line(Color c) => Container(
@@ -442,7 +444,7 @@ class GrowthChartLegend extends StatelessWidget {
                 border: Border.all(color: Colors.white, width: 2),
               ),
             ),
-            'Your child',
+            'The dot is your child. Tap the chart to read it.',
           ),
       ],
     );

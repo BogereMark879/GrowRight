@@ -8,8 +8,6 @@ String formatDate(String value) {
 
 String isoDate(DateTime d) => DateFormat('yyyy-MM-dd').format(d);
 
-String formatAgeMonths(double months) {
-  if (months < 1) return 'under 1 month';
-  final whole = months.floor();
-  return whole == 1 ? '1 month' : '$whole months';
-}
+/// 11.9 → "11.90 months".
+String formatAgeMonths(double months) =>
+    '${months.toStringAsFixed(2)} months';
